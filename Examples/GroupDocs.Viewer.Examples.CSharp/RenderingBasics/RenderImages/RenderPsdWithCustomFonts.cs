@@ -13,9 +13,9 @@ public static class RenderPsdWithCustomFonts
         // ...
 
         // Specify a folder that stores custom fonts used in a PSD file.
-        System.IO.Directory.CreateDirectory("custom_fonts_folder");
+        System.IO.Directory.CreateDirectory("custom-fonts-folder");
         // SearchOption is named in full: System.IO, which .NET 6+ projects import by default, has one too.
-        var fontSource = new FolderFontSource("custom_fonts_folder", GroupDocs.Viewer.Fonts.SearchOption.AllFolders);
+        var fontSource = new FolderFontSource("custom-fonts-folder", GroupDocs.Viewer.Fonts.SearchOption.AllFolders);
         FontSettings.SetFontSources(fontSource);
 
         using (var viewer = new Viewer("sample.psd"))

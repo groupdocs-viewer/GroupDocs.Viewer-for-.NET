@@ -9,7 +9,7 @@ using GroupDocs.Viewer;
 /// <summary>
 /// Writes log messages to a file.
 /// </summary>
-public class CustomLogger : ILogger
+internal class CustomLogger : ILogger
 {
     private readonly string _fileName;
 

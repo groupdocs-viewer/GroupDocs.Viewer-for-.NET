@@ -10,10 +10,10 @@ public static class SetCustomFonts
     {
         // ...
 
-        // Specify the font source: the custom_fonts folder holds Lobster-Regular.ttf.
+        // Specify the font source: Lobster-Regular.ttf sits next to this code.
         // SearchOption is named in full: System.IO, which .NET 6+ projects import by default, has one too.
         FolderFontSource fontSource =
-            new FolderFontSource("custom_fonts", GroupDocs.Viewer.Fonts.SearchOption.TopFolderOnly);
+            new FolderFontSource(".", GroupDocs.Viewer.Fonts.SearchOption.TopFolderOnly);
         FontSettings.SetFontSources(fontSource);
 
         using (Viewer viewer = new Viewer("harvest-launch.pptx"))
