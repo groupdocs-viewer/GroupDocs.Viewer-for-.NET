@@ -1,0 +1,144 @@
+{
+  "allow_error_waivers": true,
+  "waivers": [
+    {
+      "rule": "GDX104",
+      "paths": ["Examples/.vs"],
+      "reason": "Local Visual Studio folder under Examples. It is gitignored and is not part of the committed tree.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX202",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/SetCustomFonts/custom_fonts"
+      ],
+      "reason": "Font fixture folder keeps its existing name until the custom-font article is split into its own example.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX203",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation/UseCustomCache.cs",
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToPngOrJpeg/SetImageSizeLimitsWhenRenderingToPngJpg/ImageSizeProperties.cs"
+      ],
+      "reason": "Helper type is declared ahead of the example class. These files will be split when each article becomes one example.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX301",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer/RenderWithThreadSafeCache.cs"
+      ],
+      "reason": "The thread-safe cache sample still contains a second namespace. It stays until that article is split.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX306",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation/UseCustomCache.cs",
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToPngOrJpeg/SetImageSizeLimitsWhenRenderingToPngJpg/ImageSizeProperties.cs"
+      ],
+      "reason": "A helper type shares the file with the example class. Each article will later hold one example.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX307",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation/UseCustomCache.cs",
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToPngOrJpeg/SetImageSizeLimitsWhenRenderingToPngJpg/ImageSizeProperties.cs"
+      ],
+      "reason": "The helper type in the same file is not a static example class. It stays until the article is split.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX308",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer/RenderWithThreadSafeCache.cs"
+      ],
+      "reason": "The thread-safe cache sample still has its own Main. It stays until that article is split.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX402",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/GroupDocs.Viewer.Examples.CSharp.projitems"
+      ],
+      "reason": "projitems still lists individual Compile entries for samples that are not on the single glob yet.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX501",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp.Framework",
+        "Examples/GroupDocs.Viewer.Examples.CSharp.Net",
+        "Examples/GroupDocs.Viewer.Examples.CSharp.NetWindows"
+      ],
+      "reason": "The check walks obj and reports generated AssemblyInfo files. Runners contain only RunExamples.cs in source.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX504",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp.Framework/RunExamples.cs",
+        "Examples/GroupDocs.Viewer.Examples.CSharp.Net/RunExamples.cs",
+        "Examples/GroupDocs.Viewer.Examples.CSharp.NetWindows/RunExamples.cs"
+      ],
+      "reason": "Reference, cloud, and legacy samples are intentionally left out of the dispatch table until their articles are split.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX602",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderLotusNotesFiles/sample.nsf"
+      ],
+      "reason": "The Lotus Notes fixture is larger than 5 MB and remains the sample for that example.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX604",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/SetCustomFonts/custom_fonts"
+      ],
+      "reason": "Font files sit in a fixture folder next to the custom-font example. They stay until that article is split.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX704",
+      "paths": [
+        "developer-guide/logging.md",
+        "getting-started/how-to-run-in-docker.md",
+        "getting-started/licensing-and-subscription.md",
+        "product-overview.md",
+        "rendering-basics/render-cad-documents/specify-rendering-options.md",
+        "rendering-basics/render-spreadsheets/render-excel-and-apple-numbers-spreadsheets.md",
+        "rendering-basics/render-spreadsheets/specify-rendering-options.md",
+        "rendering-basics/render-spreadsheets/split-worksheet-into-pages.md"
+      ],
+      "reason": "Tab ids name the example, not the current page slug. Pages will be split so one article holds one example.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    },
+    {
+      "rule": "GDX717",
+      "paths": [
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation/UseCustomCache.cs",
+        "Examples/GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToPngOrJpeg/SetImageSizeLimitsWhenRenderingToPngJpg/ImageSizeProperties.cs"
+      ],
+      "reason": "The helper type in the file is not a documentation tab. It stays until the article is split.",
+      "issue": "https://github.com/groupdocs-viewer/GroupDocs.Viewer-for-.NET",
+      "expires": "2027-06-01"
+    }
+  ]
+}
