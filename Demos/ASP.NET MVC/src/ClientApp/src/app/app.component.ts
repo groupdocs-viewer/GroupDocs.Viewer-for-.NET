@@ -57,6 +57,27 @@ export class AppComponent extends ViewerAppComponent {
         this.viewerService = viewerService;
         this.pagesLoading = [];
         this.http = http;
+        this.changeDetector = cdr;
+    }
+
+    private readonly changeDetector: ChangeDetectorRef;
+
+    rotate(angle: number) {
+        if (this.formatDisabled || !this.file || !this.file.pages) {
+            return;
+        }
+
+        this.file.pages = this.file.pages.map(page => this.withRotatedAngle(page, angle));
+        if (this.file.thumbnails) {
+            this.file.thumbnails = this.file.pages.map(page => Object.assign({}, page));
+        }
+        this.changeDetector.detectChanges();
+    }
+
+    private withRotatedAngle(page: PageModel, angle: number): PageModel {
+        const current = (page as PageModel & { angle?: number }).angle || 0;
+        const next = ((current + angle) % 360 + 360) % 360;
+        return Object.assign({}, page, { angle: next });
     }
 
     preloadPages(start: number, end: number) {
