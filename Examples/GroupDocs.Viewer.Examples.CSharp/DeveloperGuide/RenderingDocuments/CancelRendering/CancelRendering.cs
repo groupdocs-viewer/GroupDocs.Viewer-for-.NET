@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.CancelRendering;
 
 using System.Diagnostics;
@@ -39,3 +42,4 @@ public static class CancelRendering
         Debug.Assert(runTask.IsCanceled);
     }
 }
+#endif

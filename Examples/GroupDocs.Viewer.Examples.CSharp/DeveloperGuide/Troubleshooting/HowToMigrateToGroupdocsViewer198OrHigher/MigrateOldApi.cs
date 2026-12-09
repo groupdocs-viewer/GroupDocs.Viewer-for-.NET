@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.Troubleshooting.HowToMigrateToGroupdocsViewer198OrHigher;
 
 using System.Collections.Generic;
@@ -37,3 +40,4 @@ public static class MigrateOldApi
         }
     }
 }
+#endif

@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.CachingResults.HowToUseCustomCacheImplementation;
 
 using System.Collections.Generic;
@@ -157,3 +160,4 @@ public static class UseCustomCache
         }
     }
 }
+#endif

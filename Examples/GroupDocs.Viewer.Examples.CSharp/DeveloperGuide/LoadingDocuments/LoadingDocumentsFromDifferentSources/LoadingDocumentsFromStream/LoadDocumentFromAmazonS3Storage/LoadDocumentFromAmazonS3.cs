@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromAmazonS3Storage;
 
 using System.IO;
@@ -42,3 +45,4 @@ public static class LoadDocumentFromAmazonS3
         }
     }
 }
+#endif

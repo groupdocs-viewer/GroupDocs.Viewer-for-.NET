@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.SetImageSizeLimitsWhenRenderingToPdf;
 
 public static class PdfImageSizeProperties
@@ -25,3 +28,4 @@ public static class PdfImageSizeProperties
         public int ImageHeight { get; set; }
     }
 }
+#endif

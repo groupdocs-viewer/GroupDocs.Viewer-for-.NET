@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPngOrJpeg.SetImageSizeLimitsWhenRenderingToPngJpg;
 
 using GroupDocs.Viewer.Options;
@@ -24,3 +27,4 @@ public static class ImageSizeProperties
     {
     }
 }
+#endif

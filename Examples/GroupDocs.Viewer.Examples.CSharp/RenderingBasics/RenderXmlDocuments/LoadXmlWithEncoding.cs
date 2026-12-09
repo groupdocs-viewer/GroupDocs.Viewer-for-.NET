@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderXmlDocuments;
 
 using GroupDocs.Viewer.Options;
@@ -15,3 +18,4 @@ public static class LoadXmlWithEncoding
         }
     }
 }
+#endif

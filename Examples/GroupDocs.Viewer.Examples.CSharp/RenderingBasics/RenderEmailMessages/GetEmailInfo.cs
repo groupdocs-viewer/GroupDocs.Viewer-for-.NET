@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderEmailMessages;
 
 using System;
@@ -23,3 +26,4 @@ public static class GetEmailInfo
         }
     }
 }
+#endif

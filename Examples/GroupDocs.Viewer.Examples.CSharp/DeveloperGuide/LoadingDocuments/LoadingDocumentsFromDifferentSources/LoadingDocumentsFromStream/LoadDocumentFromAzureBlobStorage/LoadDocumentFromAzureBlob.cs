@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromAzureBlobStorage;
 
 using System.IO;
@@ -49,3 +52,4 @@ public static class LoadDocumentFromAzureBlob
         }
     }
 }
+#endif

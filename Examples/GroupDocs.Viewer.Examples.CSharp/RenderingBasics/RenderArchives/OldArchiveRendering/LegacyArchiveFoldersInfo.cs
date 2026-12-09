@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 
 using System.IO;
@@ -29,3 +32,4 @@ public static class LegacyArchiveFoldersInfo
         }
     }
 }
+#endif

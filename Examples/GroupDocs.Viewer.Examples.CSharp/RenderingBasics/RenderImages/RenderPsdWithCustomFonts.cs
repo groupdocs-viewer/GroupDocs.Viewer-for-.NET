@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderImages;
 
 using System.IO;
@@ -31,3 +34,4 @@ public static class RenderPsdWithCustomFonts
         FontSettings.ResetFontSources();
     }
 }
+#endif

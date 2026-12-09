@@ -1,3 +1,6 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
+
 namespace GroupDocs.Viewer.Examples.CSharp.Showcases.HowToIntegrateGroupdocsViewerInAspNetCoreWebApp;
 
 public static class AspnetCoreProgram
@@ -33,3 +36,4 @@ public static class AspnetCoreProgram
         app.Run();
     }
 }
+#endif
