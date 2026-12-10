@@ -4,7 +4,7 @@ using System;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class SetImageSize
+public static class OptionsForPc3File
 {
     public static void Run()
     {
@@ -12,10 +12,10 @@ public static class SetImageSize
 
         using (var viewer = new Viewer("sample.dwg"))
         {
-            // Convert the diagram to PNG.
-            var viewOptions = new PngViewOptions("output.png");
-            // Specify a scale factor.
-            viewOptions.CadOptions = CadOptions.ForRenderingByScaleFactor(0.5f);
+            // Convert the diagram to PDF.
+            var viewOptions = new PdfViewOptions("apply-pc3-file.pdf");
+            // Specify a path to the PC3 file.
+            viewOptions.CadOptions.Pc3File = "small_page.pc3";
             viewer.View(viewOptions);
         }
     }

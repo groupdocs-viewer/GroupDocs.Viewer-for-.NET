@@ -4,7 +4,7 @@ using System;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class RenderGridLines
+public static class SpecifySkippingEmptyRowsAndColumns
 {
     public static void Run()
     {
@@ -13,9 +13,10 @@ public static class RenderGridLines
         using (var viewer = new Viewer("invoice.xlsx"))
         {
             // Convert the spreadsheet to PDF.
-            var viewOptions = new PdfViewOptions("render-grid-lines.pdf");
-            // Render grid lines.
-            viewOptions.SpreadsheetOptions.RenderGridLines = true;
+            var viewOptions = new PdfViewOptions("skip-empty-rows-and-columns.pdf");
+            // Enable skipping blank rows and columns.
+            viewOptions.SpreadsheetOptions.SkipEmptyRows = true;
+            viewOptions.SpreadsheetOptions.SkipEmptyColumns = true;
             viewer.View(viewOptions);
         }
     }

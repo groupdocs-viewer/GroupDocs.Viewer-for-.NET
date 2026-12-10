@@ -5,7 +5,7 @@ using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer.Results;
 using GroupDocs.Viewer;
 
-public static class GetWorksheetNames
+public static class GetExcelWorksheetNames
 {
     public static void Run()
     {

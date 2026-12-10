@@ -1,10 +1,11 @@
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.SpecifyRenderingOptions;
 
 using System;
+using GroupDocs.Viewer.Drawing;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class ApplyPc3File
+public static class SpecifyBackgroundColor
 {
     public static void Run()
     {
@@ -12,10 +13,11 @@ public static class ApplyPc3File
 
         using (var viewer = new Viewer("sample.dwg"))
         {
-            // Convert the diagram to PDF.
-            var viewOptions = new PdfViewOptions("apply-pc3-file.pdf");
-            // Specify a path to the PC3 file.
-            viewOptions.CadOptions.Pc3File = "small_page.pc3";
+            // Convert the document to PDF.
+            var viewOptions = new PdfViewOptions("set-background-color.pdf");
+
+            // Specify the background color.
+            viewOptions.CadOptions.BackgroundColor = Argb32Color.Transparent;
             viewer.View(viewOptions);
         }
     }

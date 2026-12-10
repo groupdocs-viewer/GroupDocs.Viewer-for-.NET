@@ -4,7 +4,7 @@ using System;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class RenderComments
+public static class RenderingComments
 {
     public static void Run()
     {

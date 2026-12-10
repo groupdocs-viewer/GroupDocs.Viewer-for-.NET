@@ -3,7 +3,7 @@ namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderSpreadsheets.Sp
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class SetWorksheetMargins
+public static class SpecifyWorksheetMargins
 {
     public static void Run()
     {

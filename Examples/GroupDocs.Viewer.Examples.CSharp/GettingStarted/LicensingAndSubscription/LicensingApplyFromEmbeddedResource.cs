@@ -2,7 +2,7 @@ namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscripti
 
 using GroupDocs.Viewer;
 
-public static class ApplyLicenseFromEmbeddedResource
+public static class LicensingApplyFromEmbeddedResource
 {
     public static void Run()
     {

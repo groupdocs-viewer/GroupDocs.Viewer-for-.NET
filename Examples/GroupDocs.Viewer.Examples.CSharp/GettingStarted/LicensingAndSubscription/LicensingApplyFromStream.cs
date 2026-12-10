@@ -3,7 +3,7 @@ namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscripti
 using System.IO;
 using GroupDocs.Viewer;
 
-public static class ApplyLicenseFromStream
+public static class LicensingApplyFromStream
 {
     public static void Run()
     {

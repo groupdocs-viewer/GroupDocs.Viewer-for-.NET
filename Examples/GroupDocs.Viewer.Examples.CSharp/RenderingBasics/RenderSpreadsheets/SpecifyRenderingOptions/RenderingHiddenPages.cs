@@ -4,7 +4,7 @@ using System;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class RenderHiddenRowsAndColumns
+public static class RenderingHiddenPages
 {
     public static void Run()
     {
@@ -13,10 +13,9 @@ public static class RenderHiddenRowsAndColumns
         using (var viewer = new Viewer("invoice.xlsx"))
         {
             // Convert the spreadsheet to PDF.
-            var viewOptions = new PdfViewOptions("render-hidden-rows-and-columns.pdf");
-            // Enable rendering hidden rows and columns.
-            viewOptions.SpreadsheetOptions.RenderHiddenRows = true;
-            viewOptions.SpreadsheetOptions.RenderHiddenColumns = true;
+            var viewOptions = new PdfViewOptions("render-hidden-pages.pdf");
+            // Enable rendering hidden pages.
+            viewOptions.RenderHiddenPages = true;
             viewer.View(viewOptions);
         }
     }

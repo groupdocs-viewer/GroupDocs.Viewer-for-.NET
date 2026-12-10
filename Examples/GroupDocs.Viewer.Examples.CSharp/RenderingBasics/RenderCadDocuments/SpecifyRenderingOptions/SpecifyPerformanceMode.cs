@@ -4,7 +4,7 @@ using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer.Results;
 using GroupDocs.Viewer;
 
-public static class EnablePerformanceMode
+public static class SpecifyPerformanceMode
 {
     public static void Run()
     {

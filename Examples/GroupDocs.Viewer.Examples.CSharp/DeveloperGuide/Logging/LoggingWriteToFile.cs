@@ -4,7 +4,7 @@ using GroupDocs.Viewer.Logging;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class WriteLogsToFile
+public static class LoggingWriteToFile
 {
     public static void Run()
     {

@@ -4,7 +4,7 @@ using System;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class SetTextOverflowMode
+public static class RenderingHiddenRowsAndColumns
 {
     public static void Run()
     {
@@ -13,9 +13,10 @@ public static class SetTextOverflowMode
         using (var viewer = new Viewer("invoice.xlsx"))
         {
             // Convert the spreadsheet to PDF.
-            var viewOptions = new PdfViewOptions("set-text-overflow-mode.pdf");
-            // Specify the AutoFitColumn mode.
-            viewOptions.SpreadsheetOptions.TextOverflowMode = TextOverflowMode.AutoFitColumn;
+            var viewOptions = new PdfViewOptions("render-hidden-rows-and-columns.pdf");
+            // Enable rendering hidden rows and columns.
+            viewOptions.SpreadsheetOptions.RenderHiddenRows = true;
+            viewOptions.SpreadsheetOptions.RenderHiddenColumns = true;
             viewer.View(viewOptions);
         }
     }

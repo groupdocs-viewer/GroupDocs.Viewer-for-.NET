@@ -3,7 +3,7 @@ namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscripti
 using System;
 using GroupDocs.Viewer;
 
-public static class ApplyMeteredLicense
+public static class LicensingApplyMeteredLicense
 {
     public static void Run()
     {

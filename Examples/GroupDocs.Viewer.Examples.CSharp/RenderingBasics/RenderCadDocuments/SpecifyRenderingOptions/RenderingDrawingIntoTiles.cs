@@ -4,7 +4,7 @@ using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer.Results;
 using GroupDocs.Viewer;
 
-public static class SplitDrawingIntoTiles
+public static class RenderingDrawingIntoTiles
 {
     public static void Run()
     {

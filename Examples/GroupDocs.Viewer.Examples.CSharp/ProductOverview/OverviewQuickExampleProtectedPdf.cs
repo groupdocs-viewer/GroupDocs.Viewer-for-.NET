@@ -3,7 +3,7 @@ namespace GroupDocs.Viewer.Examples.CSharp.ProductOverview;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
-public static class QuickExampleProtectedPdf
+public static class OverviewQuickExampleProtectedPdf
 {
     public static void Run()
     {

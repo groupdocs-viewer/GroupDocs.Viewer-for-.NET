@@ -80,7 +80,7 @@ internal class CustomLogger : ILogger
     }
 }
 
-public static class WriteLogsWithCustomLogger
+public static class LoggingWriteWithCustomLogger
 {
     public static void Run()
     {
