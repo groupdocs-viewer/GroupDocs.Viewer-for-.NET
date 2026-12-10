@@ -95,8 +95,6 @@ Directory.SetCurrentDirectory(AppContext.BaseDirectory);
 var examples = new (string Name, string Dir, Action Run)[]
 {
     ("LicensingApplyFromFile", "GettingStarted/LicensingAndSubscription", LicensingApplyFromFile.Run),
-    ("LicensingApplyFromStream", "GettingStarted/LicensingAndSubscription", LicensingApplyFromStream.Run),
-    ("LicensingApplyMeteredLicense", "GettingStarted/LicensingAndSubscription", LicensingApplyMeteredLicense.Run),
     ("LicensingApplyFromEmbeddedResource", "GettingStarted/LicensingAndSubscription", LicensingApplyFromEmbeddedResource.Run),
     ("RenderExcelToHtml", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderExcelToHtml.Run),
     ("RenderNumbersToHtml", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderNumbersToHtml.Run),
@@ -351,6 +349,8 @@ void EnterExampleDir(string dir)
     Directory.SetCurrentDirectory(path);
 }
 
+// Skipped: LicensingApplyFromStream (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/GettingStarted/LicensingAndSubscription/LicensingApplyFromStream.cs)
+// Skipped: LicensingApplyMeteredLicense (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/GettingStarted/LicensingAndSubscription/LicensingApplyMeteredLicense.cs)
 // Skipped: RenderOfdDocument (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderPdfDocuments/RenderOfdDocument.cs)
 // Skipped: LoadXmlWithEncoding (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderXmlDocuments/LoadXmlWithEncoding.cs)
 // Skipped: RenderPsdWithCustomFonts (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderImages/RenderPsdWithCustomFonts.cs)

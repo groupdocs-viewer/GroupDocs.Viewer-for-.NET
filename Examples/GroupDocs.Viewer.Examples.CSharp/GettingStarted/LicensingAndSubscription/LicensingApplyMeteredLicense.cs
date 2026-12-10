@@ -1,3 +1,5 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
 namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 
 using System;
@@ -24,3 +26,4 @@ public static class LicensingApplyMeteredLicense
         Console.WriteLine("Credits consumed: " + creditsConsumed);
     }
 }
+#endif

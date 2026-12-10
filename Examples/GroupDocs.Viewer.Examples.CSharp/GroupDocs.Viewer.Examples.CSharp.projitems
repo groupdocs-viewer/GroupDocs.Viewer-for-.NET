@@ -41,5 +41,7 @@
     <Compile Remove="$(MSBuildThisFileDirectory)**\RenderPsdWithCustomFonts.cs" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\CancelRendering.cs" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\GetEmailInfo.cs" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyFromStream.cs" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyMeteredLicense.cs" />
   </ItemGroup>
 </Project>

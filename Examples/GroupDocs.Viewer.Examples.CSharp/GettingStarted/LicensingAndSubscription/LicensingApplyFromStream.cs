@@ -1,3 +1,5 @@
+// Reference example. Excluded from compilation.
+#if REFERENCE_ONLY
 namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 
 using System.IO;
@@ -17,3 +19,4 @@ public static class LicensingApplyFromStream
         }
     }
 }
+#endif
