@@ -2,6 +2,9 @@
 
 This powerful .NET document processing API supports rendering of [170+ format formats](https://docs.groupdocs.com/viewer/net/supported-document-formats/) to HTML5, image, and PDF formats, with more than 130 formats supported for auto-detection.
 
+> **Use it from AI agents.** [GroupDocs.Viewer MCP Server](https://products.groupdocs.com/viewer/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Viewer.Mcp --yes`.
+
 <p align="center">
   <a title="Download complete GroupDocs.Viewer for .NET source code" href="https://github.com/groupdocsviewer/GroupDocs_Viewer_NET/archive/master.zip">
 	<img src="https://raw.github.com/AsposeExamples/java-examples-dashboard/master/images/downloadZip-Button-Large.png" />
