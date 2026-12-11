@@ -1,5 +1,5 @@
-// Reference example. Excluded from compilation.
-#if REFERENCE_ONLY
+// Example with prerequisites. Excluded from compilation.
+#if RUN_EXAMPLES_WITH_PREREQUISITES
 
 namespace GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.CachingResults.HowToUseCustomCacheImplementation;
 

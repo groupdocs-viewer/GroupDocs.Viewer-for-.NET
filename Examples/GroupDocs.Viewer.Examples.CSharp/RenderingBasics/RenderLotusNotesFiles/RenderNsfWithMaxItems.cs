@@ -1,3 +1,6 @@
+// Example with prerequisites. Excluded from compilation.
+#if RUN_EXAMPLES_WITH_PREREQUISITES
+
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
 
 using GroupDocs.Viewer.Options;
@@ -9,7 +12,7 @@ public static class RenderNsfWithMaxItems
     {
         // ...
 
-        using (var viewer = new Viewer("sample.nsf"))
+        using (var viewer = new Viewer("your.nsf"))
         {
             // Create an HTML file.
             var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-max-items_{0}.html");
@@ -19,3 +22,4 @@ public static class RenderNsfWithMaxItems
         }
     }
 }
+#endif

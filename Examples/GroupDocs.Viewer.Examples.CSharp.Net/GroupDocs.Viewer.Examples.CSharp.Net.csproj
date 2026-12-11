@@ -5,6 +5,9 @@
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <RootNamespace>GroupDocs.Viewer.Examples.CSharp.Net</RootNamespace>
+    <!-- Examples that require additional setup are compiled only when this property is set to true. -->
+    <RUN_EXAMPLES_WITH_PREREQUISITES>false</RUN_EXAMPLES_WITH_PREREQUISITES>
+    <DefineConstants Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' == 'true'">$(DefineConstants);RUN_EXAMPLES_WITH_PREREQUISITES</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="GroupDocs.Viewer" Version="26.10.0" />

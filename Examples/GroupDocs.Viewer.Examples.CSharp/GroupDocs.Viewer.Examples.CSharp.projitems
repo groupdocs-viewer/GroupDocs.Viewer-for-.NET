@@ -14,34 +14,40 @@
     <Compile Include="$(MSBuildThisFileDirectory)**\*.cs" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromAmazonS3.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromAzureBlob.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromFtp.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\UseCustomCache.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadXmlWithEncoding.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\MigrateOldApi.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderWithThreadSafeCache.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreProgram.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreLicense.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreAuthorization.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreUiOptions.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\HtmlImageSizeProperties.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\PdfImageSizeProperties.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\ImageSizeProperties.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToHtml.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveItemsPerPage.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSingleHtml.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToPdf.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToPng.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToJpeg.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFoldersInfo.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSpecificFolder.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFileName.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderOfdDocument.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderPsdWithCustomFonts.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\CancelRendering.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\GetEmailInfo.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyFromStream.cs" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyMeteredLicense.cs" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromAmazonS3.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromAzureBlob.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromFtp.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\UseCustomCache.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadXmlWithEncoding.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\MigrateOldApi.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderWithThreadSafeCache.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreProgram.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreLicense.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreAuthorization.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreUiOptions.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\HtmlImageSizeProperties.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\PdfImageSizeProperties.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\ImageSizeProperties.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveItemsPerPage.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSingleHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToPdf.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToPng.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToJpeg.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFoldersInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSpecificFolder.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFileName.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderOfdDocument.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderPsdWithCustomFonts.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\CancelRendering.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\GetEmailInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyFromStream.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyMeteredLicense.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToJpg.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToPdf.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToPng.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfWithFilters.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
+    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfWithMaxItems.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
   </ItemGroup>
 </Project>

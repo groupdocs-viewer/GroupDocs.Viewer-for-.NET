@@ -71,7 +71,6 @@ using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.Specif
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderEbooks;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderEmailMessages;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderImages;
-using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderMsProjectFiles;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderOutlookDataFiles;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderPdfDocuments;
@@ -84,6 +83,16 @@ using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderVisioDocuments;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderWebDocuments;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderWordDocuments;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderXmlDocuments;
+#if RUN_EXAMPLES_WITH_PREREQUISITES
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.CachingResults.HowToUseCustomCacheImplementation;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromAmazonS3Storage;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromAzureBlobStorage;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromFtp;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.CancelRendering;
+using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
+using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
+using GroupDocs.Viewer.Examples.CSharp.Showcases.HowToIntegrateGroupdocsViewerInAspNetCoreWebApp;
+#endif
 
 // Set working directory to the output folder where sample files are copied
 Directory.SetCurrentDirectory(AppContext.BaseDirectory);
@@ -227,12 +236,6 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("RenderOutlookSpecificFolder", "RenderingBasics/RenderOutlookDataFiles", RenderOutlookSpecificFolder.Run),
     ("RenderOutlookWithMaxItems", "RenderingBasics/RenderOutlookDataFiles", RenderOutlookWithMaxItems.Run),
     ("RenderOutlookWithFilters", "RenderingBasics/RenderOutlookDataFiles", RenderOutlookWithFilters.Run),
-    ("RenderNsfToHtml", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToHtml.Run),
-    ("RenderNsfToPdf", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPdf.Run),
-    ("RenderNsfToPng", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPng.Run),
-    ("RenderNsfToJpg", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToJpg.Run),
-    ("RenderNsfWithMaxItems", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithMaxItems.Run),
-    ("RenderNsfWithFilters", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithFilters.Run),
     ("RenderCadToHtml", "RenderingBasics/RenderCadDocuments/RenderCadDocuments", RenderCadToHtml.Run),
     ("RenderCadToHtmlExternal", "RenderingBasics/RenderCadDocuments/RenderCadDocuments", RenderCadToHtmlExternal.Run),
     ("RenderCadToPdf", "RenderingBasics/RenderCadDocuments/RenderCadDocuments", RenderCadToPdf.Run),
@@ -327,12 +330,52 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("RenderToPdf", "DeveloperGuide/RenderingDocuments/RenderingToPdf", RenderToPdf.Run),
     ("RenderDocxToHtml", "", RenderDocxToHtml.Run),
     ("OverviewQuickExampleHtml", "ProductOverview", OverviewQuickExampleHtml.Run),
-    ("OverviewQuickExampleProtectedPdf", "ProductOverview", OverviewQuickExampleProtectedPdf.Run)
+    ("OverviewQuickExampleProtectedPdf", "ProductOverview", OverviewQuickExampleProtectedPdf.Run),
+// These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
+#if RUN_EXAMPLES_WITH_PREREQUISITES
+    ("LicensingApplyFromStream", "GettingStarted/LicensingAndSubscription", LicensingApplyFromStream.Run),
+    ("LicensingApplyMeteredLicense", "GettingStarted/LicensingAndSubscription", LicensingApplyMeteredLicense.Run),
+    ("RenderOfdDocument", "RenderingBasics/RenderPdfDocuments", RenderOfdDocument.Run),
+    ("LoadXmlWithEncoding", "RenderingBasics/RenderXmlDocuments", LoadXmlWithEncoding.Run),
+    ("RenderPsdWithCustomFonts", "RenderingBasics/RenderImages", RenderPsdWithCustomFonts.Run),
+    ("GetEmailInfo", "RenderingBasics/RenderEmailMessages", GetEmailInfo.Run),
+    ("RenderNsfToHtml", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToHtml.Run),
+    ("RenderNsfToPdf", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPdf.Run),
+    ("RenderNsfToPng", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPng.Run),
+    ("RenderNsfToJpg", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToJpg.Run),
+    ("RenderNsfWithMaxItems", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithMaxItems.Run),
+    ("RenderNsfWithFilters", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithFilters.Run),
+    ("LegacyArchiveToHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToHtml.Run),
+    ("LegacyArchiveItemsPerPage", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveItemsPerPage.Run),
+    ("LegacyArchiveSingleHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSingleHtml.Run),
+    ("LegacyArchiveToPdf", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToPdf.Run),
+    ("LegacyArchiveToPng", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToPng.Run),
+    ("LegacyArchiveToJpeg", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToJpeg.Run),
+    ("LegacyArchiveFoldersInfo", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFoldersInfo.Run),
+    ("LegacyArchiveSpecificFolder", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSpecificFolder.Run),
+    ("LegacyArchiveFileName", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFileName.Run),
+    ("LoadDocumentFromFtp", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromFtp", LoadDocumentFromFtp.Run),
+    ("LoadDocumentFromAzureBlob", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromAzureBlobStorage", LoadDocumentFromAzureBlob.Run),
+    ("CancelRendering", "DeveloperGuide/RenderingDocuments/CancelRendering", CancelRendering.Run),
+    ("UseCustomCache", "DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation", UseCustomCache.Run),
+    ("RenderWithThreadSafeCache", "DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer", RenderWithThreadSafeCache.Run),
+    ("MigrateOldApi", "DeveloperGuide/Troubleshooting/HowToMigrateToGroupdocsViewer198OrHigher", MigrateOldApi.Run),
+    ("HtmlImageSizeProperties", "DeveloperGuide/RenderingDocuments/RenderingToHtml/SetImageSizeLimitsWhenRenderingToHtml", HtmlImageSizeProperties.Run),
+    ("ImageSizeProperties", "DeveloperGuide/RenderingDocuments/RenderingToPngOrJpeg/SetImageSizeLimitsWhenRenderingToPngJpg", ImageSizeProperties.Run),
+    ("PdfImageSizeProperties", "DeveloperGuide/RenderingDocuments/RenderingToPdf/SetImageSizeLimitsWhenRenderingToPdf", PdfImageSizeProperties.Run),
+    ("AspnetCoreProgram", "Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp", AspnetCoreProgram.Run),
+    ("AspnetCoreLicense", "Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp", AspnetCoreLicense.Run),
+    ("AspnetCoreAuthorization", "Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp", AspnetCoreAuthorization.Run),
+    ("AspnetCoreUiOptions", "Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp", AspnetCoreUiOptions.Run)
+#endif
 };
 
 var asyncExamples = new (string Name, string Dir, Func<Task> Run)[]
 {
-
+// These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
+#if RUN_EXAMPLES_WITH_PREREQUISITES
+    ("LoadDocumentFromAmazonS3", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromAmazonS3Storage", LoadDocumentFromAmazonS3.RunAsync)
+#endif
 };
 
 // Examples that threw in run-all mode. A non-empty list means a non-zero exit.
@@ -348,36 +391,6 @@ void EnterExampleDir(string dir)
     Directory.CreateDirectory(path);
     Directory.SetCurrentDirectory(path);
 }
-
-// Skipped: LicensingApplyFromStream (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/GettingStarted/LicensingAndSubscription/LicensingApplyFromStream.cs)
-// Skipped: LicensingApplyMeteredLicense (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/GettingStarted/LicensingAndSubscription/LicensingApplyMeteredLicense.cs)
-// Skipped: RenderOfdDocument (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderPdfDocuments/RenderOfdDocument.cs)
-// Skipped: LoadXmlWithEncoding (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderXmlDocuments/LoadXmlWithEncoding.cs)
-// Skipped: RenderPsdWithCustomFonts (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderImages/RenderPsdWithCustomFonts.cs)
-// Skipped: GetEmailInfo (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderEmailMessages/GetEmailInfo.cs)
-// Skipped: LegacyArchiveToHtml (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveToHtml.cs)
-// Skipped: LegacyArchiveItemsPerPage (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveItemsPerPage.cs)
-// Skipped: LegacyArchiveSingleHtml (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveSingleHtml.cs)
-// Skipped: LegacyArchiveToPdf (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveToPdf.cs)
-// Skipped: LegacyArchiveToPng (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveToPng.cs)
-// Skipped: LegacyArchiveToJpeg (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveToJpeg.cs)
-// Skipped: LegacyArchiveFoldersInfo (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveFoldersInfo.cs)
-// Skipped: LegacyArchiveSpecificFolder (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveSpecificFolder.cs)
-// Skipped: LegacyArchiveFileName (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/RenderingBasics/RenderArchives/OldArchiveRendering/LegacyArchiveFileName.cs)
-// Skipped: LoadDocumentFromFtp (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromFtp/LoadDocumentFromFtp.cs)
-// Skipped: LoadDocumentFromAmazonS3 (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromAmazonS3Storage/LoadDocumentFromAmazonS3.cs)
-// Skipped: LoadDocumentFromAzureBlob (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromAzureBlobStorage/LoadDocumentFromAzureBlob.cs)
-// Skipped: CancelRendering (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/CancelRendering/CancelRendering.cs)
-// Skipped: UseCustomCache (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation/UseCustomCache.cs)
-// Skipped: RenderWithThreadSafeCache (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer/RenderWithThreadSafeCache.cs)
-// Skipped: MigrateOldApi (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/Troubleshooting/HowToMigrateToGroupdocsViewer198OrHigher/MigrateOldApi.cs)
-// Skipped: HtmlImageSizeProperties (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToHtml/SetImageSizeLimitsWhenRenderingToHtml/HtmlImageSizeProperties.cs)
-// Skipped: ImageSizeProperties (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToPngOrJpeg/SetImageSizeLimitsWhenRenderingToPngJpg/ImageSizeProperties.cs)
-// Skipped: PdfImageSizeProperties (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/DeveloperGuide/RenderingDocuments/RenderingToPdf/SetImageSizeLimitsWhenRenderingToPdf/PdfImageSizeProperties.cs)
-// Skipped: AspnetCoreProgram (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp/AspnetCoreProgram.cs)
-// Skipped: AspnetCoreLicense (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp/AspnetCoreLicense.cs)
-// Skipped: AspnetCoreAuthorization (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp/AspnetCoreAuthorization.cs)
-// Skipped: AspnetCoreUiOptions (non-runnable reference, see GroupDocs.Viewer.Examples.CSharp/Showcases/HowToIntegrateGroupdocsViewerInAspNetCoreWebApp/AspnetCoreUiOptions.cs)
 
 // =================================================================
 //  CLI dispatch for generate_outputs.py (build once, run many)
