@@ -1,8 +1,6 @@
-// Example with prerequisites. Excluded from compilation.
-#if RUN_EXAMPLES_WITH_PREREQUISITES
-
 namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 
+using System;
 using GroupDocs.Viewer;
 
 public static class LicensingApplyFromEmbeddedResource
@@ -11,8 +9,11 @@ public static class LicensingApplyFromEmbeddedResource
     {
         // ...
 
-        License license = new License();
-        license.SetLicense("GroupDocs.Viewer.lic");
+        string embedded = ""; //Your embedded resource
+        if (!String.IsNullOrEmpty(embedded))
+        {
+            License license = new License();
+            license.SetLicense(embedded);
+        }
     }
 }
-#endif

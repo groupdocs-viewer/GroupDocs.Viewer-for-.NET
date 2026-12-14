@@ -41,10 +41,6 @@
     <Compile Remove="$(MSBuildThisFileDirectory)**\RenderPsdWithCustomFonts.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\CancelRendering.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\GetEmailInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyFromFile.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyFromEmbeddedResource.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyFromStream.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LicensingApplyMeteredLicense.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToJpg.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToPdf.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />

@@ -1,8 +1,6 @@
-// Example with prerequisites. Excluded from compilation.
-#if RUN_EXAMPLES_WITH_PREREQUISITES
-
 namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 
+using System.IO;
 using GroupDocs.Viewer;
 
 public static class LicensingApplyFromFile
@@ -12,8 +10,10 @@ public static class LicensingApplyFromFile
         // ...
 
         string licensePath = "GroupDocs.Viewer.lic";
-        License license = new License();
-        license.SetLicense(licensePath);
+        if (File.Exists(licensePath))
+        {
+            License license = new License();
+            license.SetLicense(licensePath);
+        }
     }
 }
-#endif

@@ -63,6 +63,7 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RetrievingDocumentInformat
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RetrievingDocumentInformation.HowToListAndPrintAllSupportedFileTypes;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.SearchHighlightText;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.Troubleshooting.HowToMigrateToGroupdocsViewer198OrHigher;
+using GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 using GroupDocs.Viewer.Examples.CSharp.ProductOverview;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.RenderCadDocuments;
@@ -88,7 +89,6 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDo
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromAzure;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromFtp;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.CancelRendering;
-using GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
 using GroupDocs.Viewer.Examples.CSharp.Showcases.HowToIntegrateGroupdocsViewerInAspNetCoreWebApp;
@@ -103,6 +103,10 @@ Directory.SetCurrentDirectory(AppContext.BaseDirectory);
 
 var examples = new (string Name, string Dir, Action Run)[]
 {
+    ("LicensingApplyFromFile", "GettingStarted/LicensingAndSubscription", LicensingApplyFromFile.Run),
+    ("LicensingApplyFromStream", "GettingStarted/LicensingAndSubscription", LicensingApplyFromStream.Run),
+    ("LicensingApplyMeteredLicense", "GettingStarted/LicensingAndSubscription", LicensingApplyMeteredLicense.Run),
+    ("LicensingApplyFromEmbeddedResource", "GettingStarted/LicensingAndSubscription", LicensingApplyFromEmbeddedResource.Run),
     ("RenderExcelToHtml", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderExcelToHtml.Run),
     ("RenderNumbersToHtml", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderNumbersToHtml.Run),
     ("RenderExcelToHtmlExternal", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderExcelToHtmlExternal.Run),
@@ -331,10 +335,6 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("OverviewQuickExampleProtectedPdf", "ProductOverview", OverviewQuickExampleProtectedPdf.Run),
 // These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
 #if RUN_EXAMPLES_WITH_PREREQUISITES
-    ("LicensingApplyFromFile", "GettingStarted/LicensingAndSubscription", LicensingApplyFromFile.Run),
-    ("LicensingApplyFromStream", "GettingStarted/LicensingAndSubscription", LicensingApplyFromStream.Run),
-    ("LicensingApplyMeteredLicense", "GettingStarted/LicensingAndSubscription", LicensingApplyMeteredLicense.Run),
-    ("LicensingApplyFromEmbeddedResource", "GettingStarted/LicensingAndSubscription", LicensingApplyFromEmbeddedResource.Run),
     ("RenderOfdDocument", "RenderingBasics/RenderPdfDocuments", RenderOfdDocument.Run),
     ("LoadXmlWithEncoding", "RenderingBasics/RenderXmlDocuments", LoadXmlWithEncoding.Run),
     ("RenderPsdWithCustomFonts", "RenderingBasics/RenderImages", RenderPsdWithCustomFonts.Run),

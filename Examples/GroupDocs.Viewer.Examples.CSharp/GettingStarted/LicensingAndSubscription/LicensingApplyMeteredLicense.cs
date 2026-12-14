@@ -1,6 +1,3 @@
-// Example with prerequisites. Excluded from compilation.
-#if RUN_EXAMPLES_WITH_PREREQUISITES
-
 namespace GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 
 using System;
@@ -15,6 +12,11 @@ public static class LicensingApplyMeteredLicense
         string publicKey = ""; // Your public license key
         string privateKey = ""; // Your private license key
 
+        if (String.IsNullOrEmpty(publicKey) || String.IsNullOrEmpty(privateKey))
+        {
+            return;
+        }
+
         Metered metered = new Metered();
         metered.SetMeteredKey(publicKey, privateKey);
 
@@ -27,4 +29,3 @@ public static class LicensingApplyMeteredLicense
         Console.WriteLine("Credits consumed: " + creditsConsumed);
     }
 }
-#endif
