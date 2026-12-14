@@ -41,6 +41,17 @@ jobs:
         with:
           dotnet-version: '10.0.x'
 
+      # fontconfig and the Microsoft TrueType core fonts.
+      # https://docs.groupdocs.com/viewer/net/system-requirements/
+      # https://docs.groupdocs.com/viewer/net/how-to-run-groupdocs-viewer-in-docker/
+      - name: Install Linux dependencies
+        run: |
+          sudo add-apt-repository -y multiverse
+          sudo apt-get update
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y fontconfig ttf-mscorefonts-installer
+          sudo fc-cache -f
+
       - name: Restore packages
         run: dotnet restore Examples/GroupDocs.Viewer.Examples.CSharp.Net/GroupDocs.Viewer.Examples.CSharp.Net.csproj
 

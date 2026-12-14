@@ -12,8 +12,8 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.CachingResults.ImplementTh
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.GettingUsedFonts;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadPasswordProtectedDocument;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadDocumentFromLocalDisk;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromUrl;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromUrl;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingExternalResources;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.SpecifyEncodingWhenLoadingDocuments;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.SpecifyFileTypeWhenLoadingADocument;
@@ -32,16 +32,16 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.Renderi
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToHtml.SetImageSizeLimitsWhenRenderingToHtml;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.AdjustJpegImagesQuality;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizationPdfForWeb;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizationPdfResources;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizationPdfSpreadsheets;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizeContent.OptimizationPdfRemoveAnnotations;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizeContent.OptimizationPdfRemoveFields;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizeFonts.OptimizationPdfSubsetFonts;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizeImages.OptimizationPdfConvertGrayscale;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizeImages.OptimizationPdfReduceImageQuality;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.OptimizeImages.OptimizationPdfSetMaxResolution;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdfOptions.PdfRemoveUnusedResources;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizationPdfForWeb;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizationPdfResources;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizationPdfSpreadsheets;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizeContent.OptimizationPdfRemoveAnnotations;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizeContent.OptimizationPdfRemoveFields;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizeFonts.OptimizationPdfSubsetFonts;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizeImages.OptimizationPdfConvertGrayscale;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizeImages.OptimizationPdfReduceImageQuality;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.OptimizeImages.OptimizationPdfSetMaxResolution;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.OptimizationPdf.PdfRemoveUnusedResources;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.ProtectPdfDocument;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.ReorderPages;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.RenderingToPdf.SetImageSizeLimitsWhenRenderingToPdf;
@@ -63,7 +63,6 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RetrievingDocumentInformat
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RetrievingDocumentInformation.HowToListAndPrintAllSupportedFileTypes;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.SearchHighlightText;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.Troubleshooting.HowToMigrateToGroupdocsViewer198OrHigher;
-using GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 using GroupDocs.Viewer.Examples.CSharp.ProductOverview;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.RenderCadDocuments;
@@ -85,10 +84,11 @@ using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderWordDocuments;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderXmlDocuments;
 #if RUN_EXAMPLES_WITH_PREREQUISITES
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.CachingResults.HowToUseCustomCacheImplementation;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromAmazonS3Storage;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromAzureBlobStorage;
-using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingDocumentsFromStream.LoadDocumentFromFtp;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromAmazon;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromAzure;
+using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromFtp;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.CancelRendering;
+using GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
 using GroupDocs.Viewer.Examples.CSharp.Showcases.HowToIntegrateGroupdocsViewerInAspNetCoreWebApp;
@@ -103,8 +103,6 @@ Directory.SetCurrentDirectory(AppContext.BaseDirectory);
 
 var examples = new (string Name, string Dir, Action Run)[]
 {
-    ("LicensingApplyFromFile", "GettingStarted/LicensingAndSubscription", LicensingApplyFromFile.Run),
-    ("LicensingApplyFromEmbeddedResource", "GettingStarted/LicensingAndSubscription", LicensingApplyFromEmbeddedResource.Run),
     ("RenderExcelToHtml", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderExcelToHtml.Run),
     ("RenderNumbersToHtml", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderNumbersToHtml.Run),
     ("RenderExcelToHtmlExternal", "RenderingBasics/RenderSpreadsheets/RenderExcelAndAppleNumbersSpreadsheets", RenderExcelToHtmlExternal.Run),
@@ -267,10 +265,10 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("GetFileTypeFromExtension", "DeveloperGuide/RetrievingDocumentInformation/HowToDetermineFileType", GetFileTypeFromExtension.Run),
     ("GetFileTypeFromMediaType", "DeveloperGuide/RetrievingDocumentInformation/HowToDetermineFileType", GetFileTypeFromMediaType.Run),
     ("GetFileTypeFromStream", "DeveloperGuide/RetrievingDocumentInformation/HowToDetermineFileType", GetFileTypeFromStream.Run),
-    ("LoadDocumentFromStream", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream", LoadDocumentFromStream.Run),
+    ("LoadDocumentFromStream", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream", LoadDocumentFromStream.Run),
     ("GetFileTypeAndPagesCount", "DeveloperGuide/RetrievingDocumentInformation/HowToGetFileTypeAndPagesCount", GetFileTypeAndPagesCount.Run),
     ("GetFileTypeAndPagesCountFromStream", "DeveloperGuide/RetrievingDocumentInformation/HowToGetFileTypeAndPagesCount", GetFileTypeAndPagesCountFromStream.Run),
-    ("LoadDocumentFromUrl", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromUrl", LoadDocumentFromUrl.Run),
+    ("LoadDocumentFromUrl", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream/LoadDocumentFromUrl", LoadDocumentFromUrl.Run),
     ("CheckIfFileIsEncrypted", "DeveloperGuide/RetrievingDocumentInformation/HowToCheckIfFileIsEncrypted", CheckIfFileIsEncrypted.Run),
     ("ListSupportedFileTypes", "DeveloperGuide/RetrievingDocumentInformation/HowToListAndPrintAllSupportedFileTypes", ListSupportedFileTypes.Run),
     ("GetPageWidthAndHeight", "DeveloperGuide/RetrievingDocumentInformation/HowToGetPageWidthAndHeight", GetPageWidthAndHeight.Run),
@@ -286,27 +284,27 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("SaveOutputToStream", "DeveloperGuide/RenderingDocuments/SaveOutputToStream", SaveOutputToStream.Run),
     ("AddTextWatermark", "DeveloperGuide/RenderingDocuments/AddTextWatermark", AddTextWatermark.Run),
     ("ListAttachments", "DeveloperGuide/ProcessingAttachments/HowToListAttachments", ListAttachments.Run),
-    ("ReduceImageQuality", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizeImages/OptimizationPdfReduceImageQuality", ReduceImageQuality.Run),
+    ("ReduceImageQuality", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizeImages/OptimizationPdfReduceImageQuality", ReduceImageQuality.Run),
     ("ExtractAndSaveAttachments", "DeveloperGuide/ProcessingAttachments/HowToExtractAndSaveAttachments", ExtractAndSaveAttachments.Run),
-    ("SetMaxResolution", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizeImages/OptimizationPdfSetMaxResolution", SetMaxResolution.Run),
+    ("SetMaxResolution", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizeImages/OptimizationPdfSetMaxResolution", SetMaxResolution.Run),
     ("ConvertAndViewAttachments", "DeveloperGuide/ProcessingAttachments/HowToConvertAndViewAttachments", ConvertAndViewAttachments.Run),
-    ("ConvertToGrayscale", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizeImages/OptimizationPdfConvertGrayscale", ConvertToGrayscale.Run),
+    ("ConvertToGrayscale", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizeImages/OptimizationPdfConvertGrayscale", ConvertToGrayscale.Run),
     ("LoggingWriteToFile", "DeveloperGuide/Logging", LoggingWriteToFile.Run),
     ("LoggingWriteToConsole", "DeveloperGuide/Logging", LoggingWriteToConsole.Run),
     ("LoggingWriteWithCustomLogger", "DeveloperGuide/Logging", LoggingWriteWithCustomLogger.Run),
     ("GetUsedFonts", "DeveloperGuide/GettingUsedFonts", GetUsedFonts.Run),
     ("HighlightWordInWordDocument", "DeveloperGuide/SearchHighlightText", HighlightWordInWordDocument.Run),
     ("HighlightRegexMatchesInPdf", "DeveloperGuide/SearchHighlightText", HighlightRegexMatchesInPdf.Run),
-    ("RemoveAnnotations", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizeContent/OptimizationPdfRemoveAnnotations", RemoveAnnotations.Run),
+    ("RemoveAnnotations", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizeContent/OptimizationPdfRemoveAnnotations", RemoveAnnotations.Run),
     ("ThreadSafeCacheClass", "DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer", ThreadSafeCacheClass.Run),
     ("ThreadSafeCacheKeyLocker", "DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer", ThreadSafeCacheKeyLocker.Run),
-    ("RemoveFormFields", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizeContent/OptimizationPdfRemoveFields", RemoveFormFields.Run),
+    ("RemoveFormFields", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizeContent/OptimizationPdfRemoveFields", RemoveFormFields.Run),
     ("CacheRenderingResults", "DeveloperGuide/CachingResults", CacheRenderingResults.Run),
-    ("OptimizePdfForWeb", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizationPdfForWeb", OptimizePdfForWeb.Run),
-    ("OptimizePdfResources", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizationPdfResources", OptimizePdfResources.Run),
-    ("SubsetFonts", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizeFonts/OptimizationPdfSubsetFonts", SubsetFonts.Run),
-    ("OptimizeSpreadsheets", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/OptimizationPdfSpreadsheets", OptimizeSpreadsheets.Run),
-    ("RemoveUnusedResources", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdfOptions/PdfRemoveUnusedResources", RemoveUnusedResources.Run),
+    ("OptimizePdfForWeb", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizationPdfForWeb", OptimizePdfForWeb.Run),
+    ("OptimizePdfResources", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizationPdfResources", OptimizePdfResources.Run),
+    ("SubsetFonts", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizeFonts/OptimizationPdfSubsetFonts", SubsetFonts.Run),
+    ("OptimizeSpreadsheets", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/OptimizationPdfSpreadsheets", OptimizeSpreadsheets.Run),
+    ("RemoveUnusedResources", "DeveloperGuide/RenderingDocuments/RenderingToPdf/OptimizationPdf/PdfRemoveUnusedResources", RemoveUnusedResources.Run),
     ("MigrateNewApi", "DeveloperGuide/Troubleshooting/HowToMigrateToGroupdocsViewer198OrHigher", MigrateNewApi.Run),
     ("RenderResponsiveHtml", "DeveloperGuide/RenderingDocuments/RenderingToHtml/RenderWithResponsiveLayout", RenderResponsiveHtml.Run),
     ("OptimizeHtmlForPrinting", "DeveloperGuide/RenderingDocuments/RenderingToHtml/OptimizeHtmlForPrinting", OptimizeHtmlForPrinting.Run),
@@ -333,8 +331,10 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("OverviewQuickExampleProtectedPdf", "ProductOverview", OverviewQuickExampleProtectedPdf.Run),
 // These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
 #if RUN_EXAMPLES_WITH_PREREQUISITES
+    ("LicensingApplyFromFile", "GettingStarted/LicensingAndSubscription", LicensingApplyFromFile.Run),
     ("LicensingApplyFromStream", "GettingStarted/LicensingAndSubscription", LicensingApplyFromStream.Run),
     ("LicensingApplyMeteredLicense", "GettingStarted/LicensingAndSubscription", LicensingApplyMeteredLicense.Run),
+    ("LicensingApplyFromEmbeddedResource", "GettingStarted/LicensingAndSubscription", LicensingApplyFromEmbeddedResource.Run),
     ("RenderOfdDocument", "RenderingBasics/RenderPdfDocuments", RenderOfdDocument.Run),
     ("LoadXmlWithEncoding", "RenderingBasics/RenderXmlDocuments", LoadXmlWithEncoding.Run),
     ("RenderPsdWithCustomFonts", "RenderingBasics/RenderImages", RenderPsdWithCustomFonts.Run),
@@ -354,8 +354,8 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("LegacyArchiveFoldersInfo", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFoldersInfo.Run),
     ("LegacyArchiveSpecificFolder", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSpecificFolder.Run),
     ("LegacyArchiveFileName", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFileName.Run),
-    ("LoadDocumentFromFtp", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromFtp", LoadDocumentFromFtp.Run),
-    ("LoadDocumentFromAzureBlob", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromAzureBlobStorage", LoadDocumentFromAzureBlob.Run),
+    ("LoadDocumentFromFtp", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream/LoadDocumentFromFtp", LoadDocumentFromFtp.Run),
+    ("LoadDocumentFromAzureBlob", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream/LoadDocumentFromAzure", LoadDocumentFromAzureBlob.Run),
     ("CancelRendering", "DeveloperGuide/RenderingDocuments/CancelRendering", CancelRendering.Run),
     ("UseCustomCache", "DeveloperGuide/CachingResults/HowToUseCustomCacheImplementation", UseCustomCache.Run),
     ("RenderWithThreadSafeCache", "DeveloperGuide/CachingResults/ImplementThreadSafeCacheForGroupdocsViewer", RenderWithThreadSafeCache.Run),
@@ -374,7 +374,7 @@ var asyncExamples = new (string Name, string Dir, Func<Task> Run)[]
 {
 // These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
 #if RUN_EXAMPLES_WITH_PREREQUISITES
-    ("LoadDocumentFromAmazonS3", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingDocumentsFromStream/LoadDocumentFromAmazonS3Storage", LoadDocumentFromAmazonS3.RunAsync)
+    ("LoadDocumentFromAmazonS3", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream/LoadDocumentFromAmazon", LoadDocumentFromAmazonS3.RunAsync)
 #endif
 };
 
