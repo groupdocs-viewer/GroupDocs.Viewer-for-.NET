@@ -2,6 +2,14 @@
 
 [![banner](https://raw.githubusercontent.com/groupdocs/groupdocs.github.io/master/img/banners/groupdocs-viewer-net-banner.png)](https://releases.groupdocs.com/viewer/net/)
 
+> **Use it from AI agents.** [GroupDocs.Viewer MCP Server](https://products.groupdocs.com/viewer/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Viewer.Mcp --yes`.
+
+<p align="center">
+  <a title="Download complete GroupDocs.Viewer for .NET source code" href="https://github.com/groupdocsviewer/GroupDocs_Viewer_NET/archive/master.zip">
+	<img src="https://raw.github.com/AsposeExamples/java-examples-dashboard/master/images/downloadZip-Button-Large.png" />
+  </a>
+</p>
 [Product Page](https://products.groupdocs.com/viewer/net/) | [Docs](https://docs.groupdocs.com/viewer/net/) | [Demos](https://products.groupdocs.app/viewer/family) | [API Reference](https://reference.groupdocs.com/viewer/net/) | [Blog](https://blog.groupdocs.com/category/viewer/) | [Search](https://search.groupdocs.com/) | [Free Support](https://forum.groupdocs.com/c/viewer) | [Temporary License](https://purchase.groupdocs.com/temporary-license)
 
 [GroupDocs.Viewer for .NET](https://products.groupdocs.com/viewer/net/) is a document viewer API that renders 170+ formats -- Word, Excel, PowerPoint, PDF, CAD, e-mail, archives and more -- to HTML, PDF, PNG and JPG.

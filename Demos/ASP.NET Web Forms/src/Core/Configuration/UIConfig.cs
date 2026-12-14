@@ -56,7 +56,7 @@ namespace GroupDocs.Viewer.AspNetWebForms.Core.Configuration
             "zh-hant", // zh-Hant" - 中文(繁體)
         };
 
-        internal bool Rotate { get; private set; } = false;
+        internal bool Rotate { get; private set; } = true;
         internal bool SaveRotateState { get; private set; } = false;
         internal ViewerType ViewerType { get; private set; }
 
