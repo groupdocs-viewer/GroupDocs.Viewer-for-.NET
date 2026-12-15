@@ -1,8 +1,6 @@
-// Example with prerequisites. Excluded from compilation.
-#if RUN_EXAMPLES_WITH_PREREQUISITES
-
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 
+using System.IO;
 using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer;
 
@@ -11,8 +9,10 @@ public static class LegacyArchiveToPdf
     public static void Run()
     {
         // ...
+        string zipPath = "documents.zip";
+        if (!System.IO.File.Exists(zipPath)){ return; }
 
-        using (var viewer = new Viewer("documents.zip"))
+        using (var viewer = new Viewer(zipPath))
         {
             // Create a PDF file.
             var viewOptions = new PdfViewOptions("output.pdf");
@@ -20,4 +20,3 @@ public static class LegacyArchiveToPdf
         }
     }
 }
-#endif

@@ -1,6 +1,3 @@
-// Example with prerequisites. Excluded from compilation.
-#if RUN_EXAMPLES_WITH_PREREQUISITES
-
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 
 using System.IO;
@@ -14,8 +11,10 @@ public static class LegacyArchiveFoldersInfo
     public static void Run()
     {
         // ...
+        string zipPath = "documents.zip";
+        if (!System.IO.File.Exists(zipPath)){ return; }
 
-        using (var viewer = new Viewer("documents.zip"))
+        using (var viewer = new Viewer(zipPath))
         {
             var viewInfoOptions = ViewInfoOptions.ForHtmlView();
             var viewInfo = viewer.GetViewInfo(viewInfoOptions) as ArchiveViewInfo;
@@ -32,4 +31,3 @@ public static class LegacyArchiveFoldersInfo
         }
     }
 }
-#endif

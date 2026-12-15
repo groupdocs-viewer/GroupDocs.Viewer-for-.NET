@@ -66,6 +66,7 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.Troubleshooting.HowToMigra
 using GroupDocs.Viewer.Examples.CSharp.GettingStarted.LicensingAndSubscription;
 using GroupDocs.Viewer.Examples.CSharp.ProductOverview;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives;
+using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.RenderCadDocuments;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.SpecifyRenderingOptions;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderEbooks;
@@ -90,7 +91,6 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDo
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromAzure;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromFtp;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.CancelRendering;
-using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
 using GroupDocs.Viewer.Examples.CSharp.Showcases.HowToIntegrateGroupdocsViewerInAspNetCoreWebApp;
 #endif
 
@@ -261,6 +261,14 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("OptionsForPc3File", "RenderingBasics/RenderCadDocuments/SpecifyRenderingOptions", OptionsForPc3File.Run),
     ("RenderingDrawingIntoTiles", "RenderingBasics/RenderCadDocuments/SpecifyRenderingOptions", RenderingDrawingIntoTiles.Run),
     ("SpecifyPerformanceMode", "RenderingBasics/RenderCadDocuments/SpecifyRenderingOptions", SpecifyPerformanceMode.Run),
+    ("LegacyArchiveToHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToHtml.Run),
+    ("LegacyArchiveSingleHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSingleHtml.Run),
+    ("LegacyArchiveToPdf", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToPdf.Run),
+    ("LegacyArchiveToPng", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToPng.Run),
+    ("LegacyArchiveToJpeg", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToJpeg.Run),
+    ("LegacyArchiveFoldersInfo", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFoldersInfo.Run),
+    ("LegacyArchiveSpecificFolder", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSpecificFolder.Run),
+    ("LegacyArchiveFileName", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFileName.Run),
     ("LoadArchive", "RenderingBasics/RenderArchives", LoadArchive.Run),
     ("RenderArchiveToHtml", "RenderingBasics/RenderArchives", RenderArchiveToHtml.Run),
     ("RenderArchiveToPdf", "RenderingBasics/RenderArchives", RenderArchiveToPdf.Run),
@@ -345,15 +353,7 @@ var examples = new (string Name, string Dir, Action Run)[]
 // These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
 #if RUN_EXAMPLES_WITH_PREREQUISITES
     ("GetEmailInfo", "RenderingBasics/RenderEmailMessages", GetEmailInfo.Run),
-    ("LegacyArchiveToHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToHtml.Run),
     ("LegacyArchiveItemsPerPage", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveItemsPerPage.Run),
-    ("LegacyArchiveSingleHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSingleHtml.Run),
-    ("LegacyArchiveToPdf", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToPdf.Run),
-    ("LegacyArchiveToPng", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToPng.Run),
-    ("LegacyArchiveToJpeg", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToJpeg.Run),
-    ("LegacyArchiveFoldersInfo", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFoldersInfo.Run),
-    ("LegacyArchiveSpecificFolder", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSpecificFolder.Run),
-    ("LegacyArchiveFileName", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveFileName.Run),
     ("LoadDocumentFromFtp", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream/LoadDocumentFromFtp", LoadDocumentFromFtp.Run),
     ("LoadDocumentFromAzureBlob", "DeveloperGuide/LoadingDocuments/LoadingDocumentsFromDifferentSources/LoadingFromStream/LoadDocumentFromAzure", LoadDocumentFromAzureBlob.Run),
     ("CancelRendering", "DeveloperGuide/RenderingDocuments/CancelRendering", CancelRendering.Run),

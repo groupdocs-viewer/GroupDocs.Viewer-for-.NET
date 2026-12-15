@@ -27,15 +27,7 @@
     <Compile Remove="$(MSBuildThisFileDirectory)**\HtmlImageSizeProperties.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\PdfImageSizeProperties.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\ImageSizeProperties.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveItemsPerPage.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSingleHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToPdf.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToPng.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveToJpeg.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFoldersInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSpecificFolder.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFileName.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\CancelRendering.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\GetEmailInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
   </ItemGroup>
