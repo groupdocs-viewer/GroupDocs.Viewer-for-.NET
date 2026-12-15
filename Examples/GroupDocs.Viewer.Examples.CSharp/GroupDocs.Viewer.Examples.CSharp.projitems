@@ -18,7 +18,6 @@
     <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromAzureBlob.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\LoadDocumentFromFtp.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\UseCustomCache.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\LoadXmlWithEncoding.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\MigrateOldApi.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\RenderWithThreadSafeCache.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\AspnetCoreProgram.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
@@ -37,15 +36,7 @@
     <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFoldersInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveSpecificFolder.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\LegacyArchiveFileName.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderOfdDocument.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderPsdWithCustomFonts.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\CancelRendering.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
     <Compile Remove="$(MSBuildThisFileDirectory)**\GetEmailInfo.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToHtml.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToJpg.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToPdf.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfToPng.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfWithFilters.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
-    <Compile Remove="$(MSBuildThisFileDirectory)**\RenderNsfWithMaxItems.cs" Condition="'$(RUN_EXAMPLES_WITH_PREREQUISITES)' != 'true'" />
   </ItemGroup>
 </Project>

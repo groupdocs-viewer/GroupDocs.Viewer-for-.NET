@@ -1,6 +1,3 @@
-// Example with prerequisites. Excluded from compilation.
-#if RUN_EXAMPLES_WITH_PREREQUISITES
-
 namespace GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderImages;
 
 using System.IO;
@@ -14,6 +11,9 @@ public static class RenderPsdWithCustomFonts
     public static void Run()
     {
         // ...
+
+        // PSD files are supported only on .NET Framework.
+        return;// Remove this statement once you have provided the paths to your folders and files.
 
         // Specify a folder that stores custom fonts used in a PSD file.
         System.IO.Directory.CreateDirectory("custom-fonts-folder");
@@ -34,4 +34,3 @@ public static class RenderPsdWithCustomFonts
         FontSettings.ResetFontSources();
     }
 }
-#endif

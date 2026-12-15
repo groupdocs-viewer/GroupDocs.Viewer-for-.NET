@@ -71,6 +71,7 @@ using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderCadDocuments.Specif
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderEbooks;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderEmailMessages;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderImages;
+using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderMsProjectFiles;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderOutlookDataFiles;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderPdfDocuments;
@@ -90,7 +91,6 @@ using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDo
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.LoadingDocuments.LoadingDocumentsFromDifferentSources.LoadingFromStream.LoadDocumentFromFtp;
 using GroupDocs.Viewer.Examples.CSharp.DeveloperGuide.RenderingDocuments.CancelRendering;
 using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderArchives.OldArchiveRendering;
-using GroupDocs.Viewer.Examples.CSharp.RenderingBasics.RenderLotusNotesFiles;
 using GroupDocs.Viewer.Examples.CSharp.Showcases.HowToIntegrateGroupdocsViewerInAspNetCoreWebApp;
 #endif
 
@@ -151,6 +151,7 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("RenderPdfImagesInSvg", "RenderingBasics/RenderPdfDocuments", RenderPdfImagesInSvg.Run),
     ("RenderPdfDisableCopyProtection", "RenderingBasics/RenderPdfDocuments", RenderPdfDisableCopyProtection.Run),
     ("RepairCorruptedPdf", "RenderingBasics/RenderPdfDocuments", RepairCorruptedPdf.Run),
+    ("RenderOfdDocument", "RenderingBasics/RenderPdfDocuments", RenderOfdDocument.Run),
     ("RenderPdfPopupAnnotations", "RenderingBasics/RenderPdfDocuments", RenderPdfPopupAnnotations.Run),
     ("RenderWorksheetOnOnePage", "RenderingBasics/RenderSpreadsheets/SplitWorksheetIntoPages", RenderWorksheetOnOnePage.Run),
     ("SplitWorksheetByPageBreaks", "RenderingBasics/RenderSpreadsheets/SplitWorksheetIntoPages", SplitWorksheetByPageBreaks.Run),
@@ -205,6 +206,7 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("RenderWebWithMargins", "RenderingBasics/RenderWebDocuments", RenderWebWithMargins.Run),
     ("RenderWebWithPageSize", "RenderingBasics/RenderWebDocuments", RenderWebWithPageSize.Run),
     ("LoadXmlDocument", "RenderingBasics/RenderXmlDocuments", LoadXmlDocument.Run),
+    ("LoadXmlWithEncoding", "RenderingBasics/RenderXmlDocuments", LoadXmlWithEncoding.Run),
     ("RenderXmlToHtml", "RenderingBasics/RenderXmlDocuments", RenderXmlToHtml.Run),
     ("RenderXmlToPdf", "RenderingBasics/RenderXmlDocuments", RenderXmlToPdf.Run),
     ("RenderXmlToImages", "RenderingBasics/RenderXmlDocuments", RenderXmlToImages.Run),
@@ -222,6 +224,7 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("RenderImageToPdf", "RenderingBasics/RenderImages", RenderImageToPdf.Run),
     ("RenderImageToPng", "RenderingBasics/RenderImages", RenderImageToPng.Run),
     ("RenderImageToJpg", "RenderingBasics/RenderImages", RenderImageToJpg.Run),
+    ("RenderPsdWithCustomFonts", "RenderingBasics/RenderImages", RenderPsdWithCustomFonts.Run),
     ("RenderEmailToHtml", "RenderingBasics/RenderEmailMessages", RenderEmailToHtml.Run),
     ("RenderEmailToHtmlExternal", "RenderingBasics/RenderEmailMessages", RenderEmailToHtmlExternal.Run),
     ("RenderEmailToPdf", "RenderingBasics/RenderEmailMessages", RenderEmailToPdf.Run),
@@ -238,6 +241,12 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("RenderOutlookSpecificFolder", "RenderingBasics/RenderOutlookDataFiles", RenderOutlookSpecificFolder.Run),
     ("RenderOutlookWithMaxItems", "RenderingBasics/RenderOutlookDataFiles", RenderOutlookWithMaxItems.Run),
     ("RenderOutlookWithFilters", "RenderingBasics/RenderOutlookDataFiles", RenderOutlookWithFilters.Run),
+    ("RenderNsfToHtml", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToHtml.Run),
+    ("RenderNsfToPdf", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPdf.Run),
+    ("RenderNsfToPng", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPng.Run),
+    ("RenderNsfToJpg", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToJpg.Run),
+    ("RenderNsfWithMaxItems", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithMaxItems.Run),
+    ("RenderNsfWithFilters", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithFilters.Run),
     ("RenderCadToHtml", "RenderingBasics/RenderCadDocuments/RenderCadDocuments", RenderCadToHtml.Run),
     ("RenderCadToHtmlExternal", "RenderingBasics/RenderCadDocuments/RenderCadDocuments", RenderCadToHtmlExternal.Run),
     ("RenderCadToPdf", "RenderingBasics/RenderCadDocuments/RenderCadDocuments", RenderCadToPdf.Run),
@@ -335,16 +344,7 @@ var examples = new (string Name, string Dir, Action Run)[]
     ("OverviewQuickExampleProtectedPdf", "ProductOverview", OverviewQuickExampleProtectedPdf.Run),
 // These examples require additional setup. To run them, set the RUN_EXAMPLES_WITH_PREREQUISITES constant to true in the project file.
 #if RUN_EXAMPLES_WITH_PREREQUISITES
-    ("RenderOfdDocument", "RenderingBasics/RenderPdfDocuments", RenderOfdDocument.Run),
-    ("LoadXmlWithEncoding", "RenderingBasics/RenderXmlDocuments", LoadXmlWithEncoding.Run),
-    ("RenderPsdWithCustomFonts", "RenderingBasics/RenderImages", RenderPsdWithCustomFonts.Run),
     ("GetEmailInfo", "RenderingBasics/RenderEmailMessages", GetEmailInfo.Run),
-    ("RenderNsfToHtml", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToHtml.Run),
-    ("RenderNsfToPdf", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPdf.Run),
-    ("RenderNsfToPng", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToPng.Run),
-    ("RenderNsfToJpg", "RenderingBasics/RenderLotusNotesFiles", RenderNsfToJpg.Run),
-    ("RenderNsfWithMaxItems", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithMaxItems.Run),
-    ("RenderNsfWithFilters", "RenderingBasics/RenderLotusNotesFiles", RenderNsfWithFilters.Run),
     ("LegacyArchiveToHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveToHtml.Run),
     ("LegacyArchiveItemsPerPage", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveItemsPerPage.Run),
     ("LegacyArchiveSingleHtml", "RenderingBasics/RenderArchives/OldArchiveRendering", LegacyArchiveSingleHtml.Run),
