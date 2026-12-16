@@ -10,10 +10,10 @@ public static class RenderNsfToPng
     public static void Run()
     {
         // ...
-        string nfsFilePath = "your.nsf";
-        if(!System.IO.File.Exists(nfsFilePath)){ return;}
+        string nsfFilePath = "your.nsf";
+        if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-        using (var viewer = new Viewer(nfsFilePath))
+        using (var viewer = new Viewer(nsfFilePath))
         {
             // Convert the NSF file to PNG.
             // {0} is replaced with the page numbers in the output image names.

@@ -9,10 +9,10 @@ public static class RenderNsfToHtml
     public static void Run()
     {
         // ...
-        string nfsFilePath = "your.nsf";
-        if(!System.IO.File.Exists(nfsFilePath)){ return;}
+        string nsfFilePath = "your.nsf";
+        if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-        using (var viewer = new Viewer(nfsFilePath))
+        using (var viewer = new Viewer(nsfFilePath))
         {
            // Create an HTML file.
             var viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html");

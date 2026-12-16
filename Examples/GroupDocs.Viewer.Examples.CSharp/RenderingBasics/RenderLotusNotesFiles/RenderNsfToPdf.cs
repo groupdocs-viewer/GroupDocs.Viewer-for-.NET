@@ -9,10 +9,10 @@ public static class RenderNsfToPdf
     public static void Run()
     {
         // ...
-        string nfsFilePath = "your.nsf";
-        if(!System.IO.File.Exists(nfsFilePath)){ return;}
+        string nsfFilePath = "your.nsf";
+        if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-        using (var viewer = new Viewer(nfsFilePath))
+        using (var viewer = new Viewer(nsfFilePath))
         {
             // Create a PDF file.
             var viewOptions = new PdfViewOptions("output.pdf");
